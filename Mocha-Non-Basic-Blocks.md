@@ -1,12 +1,8 @@
-## Non Basic Blocks
+## Non Basic Blocks (Hooks)
 
-Phpunit setup, teardown, setupBeforeClass and teardownAfterClass have similar functions on mocha:
+With its default "BDD"-style interface, Mocha provides the hooks before(), after(), beforeEach(), and afterEach(). These should be used to set up preconditions and clean up after your tests.
 
-- **before**
-- **beforeEach**
-- **after**
-- **afterEach**
-
+This is quite similar to Phpunit setup, teardown, setupBeforeClass and teardownAfterClass functions.
 
 Take a look at this code illustration:
 
