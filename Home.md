@@ -51,6 +51,6 @@ Example:
         PubSub.publishSync(message, "some payload");
 
         assert(callBackSpy.calledOnce);
-        assert(callBackSpy.calledWith);
+        assert(callBackSpy.calledWith(message), 'Incorrect call args');
     }
   
