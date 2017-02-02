@@ -19,6 +19,12 @@ Each test must have [**basic blocks**](Mocha-Basic-Blocks) and could have the ot
 
 # Chai - assert
 
+«Chai is a BDD / TDD assertion library for node and the browser that can be delightfully paired with any javascript testing framework»
 
+We will use only the assert part of this library because it is more similar to phpUnit asserts ;)
 
-Documentation on [chai #assert site](http://chaijs.com/guide/styles/#assert)
+In order to use that import it like this:
+
+    var assert = require('chai').assert;
+
+Documentation on [chai site](http://chaijs.com/api/assert/)
