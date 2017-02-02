@@ -42,7 +42,7 @@ Require sinon like this:
 
 Example:
 
-`
+
     "test should call subscribers with message as first argument" : function () {
         var message = "an example message";
         var callBackSpy = sinon.spy();
@@ -52,5 +52,5 @@ Example:
 
         assert(callBackSpy.calledOnce);
         assert(callBackSpy.calledWith);
-    }`
+    }
   
