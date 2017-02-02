@@ -42,14 +42,15 @@ Require sinon like this:
 
 Example:
 
-```"test should call subscribers with message as first argument" : function () {
-    var message = "an example message";
-    var callBackSpy = sinon.spy();
+`
+    "test should call subscribers with message as first argument" : function () {
+        var message = "an example message";
+        var callBackSpy = sinon.spy();
 
-    PubSub.subscribe(message, callBackSpy);
-    PubSub.publishSync(message, "some payload");
+        PubSub.subscribe(message, callBackSpy);
+        PubSub.publishSync(message, "some payload");
 
-    assert(callBackSpy.calledOnce);
-    assert(callBackSpy.calledWith);
-}```
+        assert(callBackSpy.calledOnce);
+        assert(callBackSpy.calledWith);
+    }`
   
