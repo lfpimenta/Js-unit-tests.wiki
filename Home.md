@@ -26,5 +26,7 @@ We will use only the assert part of this library because it is more similar to p
 In order to use that import it like this:
 
     var assert = require('chai').assert;
+    var foo = 'bar';
+    assert.equal(foo, 'bar', 'foo equal `bar`');
 
-Documentation on [chai site](http://chaijs.com/api/assert/)
+Documentation on [chai site](http://chaijs.com/guide/styles/#assert)
